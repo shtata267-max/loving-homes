@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Loving Homes | FAQ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="header-flex">
+    <div class="header-left">
+      <a href="index.html" class="logo">Loving Homes</a>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+    </div>
+    <div class="header-controls">
+      <div class="font-controls">
+        <button onclick="decreaseFont()" class="font-btn">A-</button>
+        <button onclick="increaseFont()" class="font-btn">A+</button>
+        <button onclick="toggleLanguage()" id="langToggle" class="lang-btn">English</button>
+      </div>
+      <button onclick="toggleTextToSpeech()" id="ttsBtn" class="tts-btn">استمع</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html" data-i18n="home">الرئيسية</a></li>
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="gallery.html" data-i18n="gallery">معرض الصور</a></li>
+        <li><a href="video.html" data-i18n="video">الفيديو</a></li>
+        <li><a href="faq.html" class="active" data-i18n="faq">الأسئلة الشائعة</a></li>
+        <li><a href="booking.html" data-i18n="booking">الحجز</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero about-hero">
+    <div class="container hero-content">
+      <h1 data-i18n="faqTitle">الأسئلة الشائعة</h1>
+      <p data-i18n="faqDesc">
+        ستجد هنا إجابات على الأسئلة الأكثر شيوعاً من عملائنا حول خدماتنا والحجز والإقامة والرعاية في الفندق.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-box container">
+    <h2 data-i18n="commonQuestions">الأسئلة الأكثر شيوعاً</h2>
+
+    <div class="faq-item">
+      <button class="faq-question" data-i18n="faq1Q">ما هي متطلبات الحجز؟</button>
+      <div class="faq-answer">
+        <p data-i18n="faq1A">تحتاج إلى تقديم معلومات أساسية عن الكلب وتواريخ التطعيم وتفاصيل اتصال صاحب الحيوان.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" data-i18n="faq2Q">هل يمكنني إلغاء الحجز؟</button>
+      <div class="faq-answer">
+        <p data-i18n="faq2A">نعم، يمكنك الإلغاء حتى 24 ساعة قبل الوصول المحدد دون أي رسوم إضافية.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" data-i18n="faq3Q">هل يمكنني تعديل تاريخ الحجز؟</button>
+      <div class="faq-answer">
+        <p data-i18n="faq3A">نعم، يمكنك بسهولة تعديل الحجز بالاتصال بنا عبر الهاتف أو البريد الإلكتروني.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" data-i18n="faq4Q">هل هناك إشراف بيطرية؟</button>
+      <div class="faq-answer">
+        <p data-i18n="faq4A">نعم، لدينا فريق بيطرية متاح على مدار الساعة لمراقبة صحة الكلاب.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" data-i18n="faq5Q">هل يتم إرسال صور وتحديثات يومية؟</button>
+      <div class="faq-answer">
+        <p data-i18n="faq5A">نعم، نرسل صور ومقاطع فيديو يومية لصاحب الكلب لإبقائك على اطلاع بحالة حيوانك الأليف.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" data-i18n="faq6Q">هل توجد خدمة استلام؟</button>
+      <div class="faq-answer">
+        <p data-i18n="faq6A">نعم، نوفر خدمة الاستلام والتوصيل عند الطلب.</p>
+      </div>
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="main-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3 data-i18n="logo">Loving Homes</h3>
+      <p data-i18n="footerDesc">فندق كلاب فاخر في هونغ كونغ يوفر بيئة آمنة ومريحة لرفيقك الوفي.</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="quickLinks">روابط سريعة</h4>
+      <ul class="footer-links">
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 data-i18n="contactInfo">اتصل بنا</h4>
+      <p data-i18n="location">هونغ كونغ</p>
+      <p>info@lovinghomes.hk</p>
+      <p>+852 0000 0000</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="copyright">© 2025 بيوت الحب. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+

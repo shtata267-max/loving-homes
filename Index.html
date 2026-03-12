@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Loving Homes | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="header-flex">
+    <div class="header-left">
+      <a href="index.html" class="logo">Loving Homes</a>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+    </div>
+    <div class="header-controls">
+      <div class="font-controls">
+        <button onclick="decreaseFont()" class="font-btn">A-</button>
+        <button onclick="increaseFont()" class="font-btn">A+</button>
+        <button onclick="toggleLanguage()" id="langToggle" class="lang-btn">English</button>
+      </div>
+      <button onclick="toggleTextToSpeech()" id="ttsBtn" class="tts-btn">استمع</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html" class="active" data-i18n="home">الرئيسية</a></li>
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="gallery.html" data-i18n="gallery">معرض الصور</a></li>
+        <li><a href="video.html" data-i18n="video">الفيديو</a></li>
+        <li><a href="faq.html" data-i18n="faq">الأسئلة الشائعة</a></li>
+        <li><a href="booking.html" data-i18n="booking">الحجز</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1 data-i18n="heroTitle">فندق بيوت الحب للكلاب في هونغ كونغ</h1>
+      <p data-i18n="heroDesc">
+        نقدمة تجربة إقامة فاخرة ومتكاملة لرفيقك الوفي، مع رعاية على مدار الساعة، ومرافق متميزة، وخدمات مهنية، واهتمام بالتفاصيل التي تضمن راحة وسلامة غير مسبوقة.
+      </p>
+
+      <ul class="hero-list">
+        <li>✔ غرف فاخرة</li>
+        <li>✔ رقابة بيطرية على مدار الساعة</li>
+        <li>✔ أنشطة ترفيهية يومية</li>
+        <li>✔ صور ومقاطع فيديو مباشرة لأصحاب الحيوانات</li>
+      </ul>
+
+      <div class="hero-buttons">
+        <a href="packages.html" class="btn-gold" data-i18n="viewPackages">عرض الباقات</a>
+        <a href="booking.html" class="btn-outline" data-i18n="bookNow">احجز الآن</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-box container">
+    <h2 data-i18n="whyChoose">لماذا تختار بيوت الحب؟</h2>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3 data-i18n="luxuryFacilities">مرافق فاخرة</h3>
+        <p data-i18n="luxuryDesc">غرف واسعة مع التدفئة والتبريد، وتلفزيون، وإضاءة ناعمة، ومناطق داخلية وخارجية للعب.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3 data-i18n="veterinaryCare">رعاية بيطرية 24/7</h3>
+        <p data-i18n="veterinaryDesc">فريق متخصص يراقب صحة كلبك على مدار الساعة لضمان أقصى درجات السلامة.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3 data-i18n="recreationalActivities">أنشطة ترفيهية</h3>
+        <p data-i18n="recreationalDesc">تمارين، ألعاب ذهنية، جلسات استرخاء، ومشي في الطبيعة.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3 data-i18n="liveUpdates">تحديثات مباشرة</h3>
+        <p data-i18n="liveUpdatesDesc">صور ومقاطع فيديو يومية ترسل مباشرة إلى هاتفك لاطمئنانك.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-box container">
+    <h2 data-i18n="ourFacilities">مرافقنا</h2>
+    <ul class="list">
+      <li>خدمات سبا وعناية مهنية.</li>
+      <li>غرف فندقية مجهزة خصيصاً.</li>
+      <li>مساحات خضراء للعب والاسترخاء.</li>
+      <li>مسار agility والتدريب.</li>
+      <li>خدمة الاستلام والتوصيل.</li>
+      <li>كاميرات مراقبة على مدار الساعة.</li>
+    </ul>
+  </section>
+
+  <section class="section-box container">
+    <h2 data-i18n="stayPackages">باقات الإقامة</h2>
+
+    <div class="packages-grid">
+      <div class="package-card">
+        <h3 data-i18n="premiumPackage">الباقة الذهبية</h3>
+        <p data-i18n="premiumDesc">أعلى مستوى من الفخامة، أنشطة يومية، مساحة خاصة، تحديثات مستمرة.</p>
+        <a href="packages.html" class="btn-gold" data-i18n="viewDetails">عرض التفاصيل</a>
+      </div>
+
+      <div class="package-card">
+        <h3 data-i18n="classicPackage">الباقة الكلاسيكية</h3>
+        <p data-i18n="classicDesc">راحة ممتازة، أنشطة أساسية، مراقبة يومية.</p>
+        <a href="packages.html" class="btn-gold" data-i18n="viewDetails">عرض التفاصيل</a>
+      </div>
+
+      <div class="package-card">
+        <h3 data-i18n="dayPassPackage">باقة اليوم الواحد</h3>
+        <p data-i18n="dayPassDesc">أنشطة ممتعة، وقت للعب، ورعاية طوال اليوم.</p>
+        <a href="packages.html" class="btn-gold" data-i18n="viewDetails">عرض التفاصيل</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2 data-i18n="ctaTitle">هل أنت مستعد لمنح كلبك تجربة فندقية لا تُنسى؟</h2>
+      <p data-i18n="ctaDesc">املأ نموذج الحجز وسنتواصل معك فوراً لتأكيد التفاصيل.</p>
+      <a href="booking.html" class="btn-gold" data-i18n="startBooking">ابدأ الحجز</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="main-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3 data-i18n="logo">Loving Homes</h3>
+      <p data-i18n="footerDesc">فندق كلاب فاخر في هونغ كونغ يوفر بيئة آمنة ومريحة لرفيقك الوفي.</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="quickLinks">روابط سريعة</h4>
+      <ul class="footer-links">
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 data-i18n="contactInfo">اتصل بنا</h4>
+      <p data-i18n="location">هونغ كونغ</p>
+      <p>info@lovinghomes.hk</p>
+      <p>+852 0000 0000</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="copyright">© 2025 بيوت الحب. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
+
+

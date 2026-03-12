@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Loving Homes | Booking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="header-flex">
+    <div class="header-left">
+      <a href="index.html" class="logo">Loving Homes</a>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+    </div>
+    <div class="header-controls">
+      <div class="font-controls">
+        <button onclick="decreaseFont()" class="font-btn">A-</button>
+        <button onclick="increaseFont()" class="font-btn">A+</button>
+        <button onclick="toggleLanguage()" id="langToggle" class="lang-btn">English</button>
+      </div>
+      <button onclick="toggleTextToSpeech()" id="ttsBtn" class="tts-btn">استمع</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html" data-i18n="home">الرئيسية</a></li>
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="gallery.html" data-i18n="gallery">معرض الصور</a></li>
+        <li><a href="video.html" data-i18n="video">الفيديو</a></li>
+        <li><a href="faq.html" data-i18n="faq">الأسئلة الشائعة</a></li>
+        <li><a href="booking.html" class="active" data-i18n="booking">الحجز</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero about-hero">
+    <div class="container hero-content">
+      <h1 data-i18n="bookingTitle">نموذج الحجز</h1>
+      <p data-i18n="bookingDesc">
+        املأ المعلومات أدناه وسنتواصل معك لتأكيد الحجز وترتيب التفاصيل المناسبة لإقامة كلبك.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-box container">
+    <h2 data-i18n="bookingInfo">معلومات الحجز</h2>
+
+    <form class="booking-form" id="booking-form">
+
+      <label data-i18n="ownerName">اسم صاحب الكلب</label>
+      <input type="text" data-i18n-placeholder="ownerNamePlaceholder" placeholder="أدخل اسمك الكامل" required>
+
+      <label data-i18n="phone">رقم الهاتف</label>
+      <input type="tel" placeholder="مثال: 0790000000" required>
+
+      <label data-i18n="email">البريد الإلكتروني</label>
+      <input type="email" placeholder="example@mail.com" required>
+
+      <label data-i18n="dogName">اسم الكلب</label>
+      <input type="text" data-i18n-placeholder="dogNamePlaceholder" placeholder="اسم الكلب" required>
+
+      <label data-i18n="dogBreed">سلالة الكلب</label>
+      <input type="text" data-i18n-placeholder="dogBreedPlaceholder" placeholder="مثال: هusky، golden، poodle" required>
+
+      <label data-i18n="age">العمر</label>
+      <input type="number" data-i18n-placeholder="agePlaceholder" placeholder="عمر الكلب بالسنوات" required>
+
+      <label data-i18n="selectPackage">اختر الباقة</label>
+      <select required>
+        <option value="" data-i18n="selectPackageOption">اختر الباقة</option>
+        <option value="premium" data-i18n="premiumPackage">الباقة الذهبية</option>
+        <option value="classic" data-i18n="classicPackage">الباقة الكلاسيكية</option>
+        <option value="daypass" data-i18n="dayPassPackage">باقة اليوم الواحد</option>
+        <option value="custom" data-i18n="customPackage">باقة مخصصة</option>
+      </select>
+
+      <label data-i18n="arrivalDate">تاريخ الوصول</label>
+      <input type="date" required>
+
+      <label data-i18n="departureDate">تاريخ المغادرة</label>
+      <input type="date" required>
+
+      <label data-i18n="notes">ملاحظات إضافية</label>
+      <textarea data-i18n-placeholder="notesPlaceholder" placeholder="اكتب أي متطلبات أو احتياجات خاصة"></textarea>
+
+      <button type="submit" class="btn-gold" data-i18n="submitBtn">إرسال الطلب</button>
+
+    </form>
+  </section>
+
+</main>
+
+<footer class="main-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3 data-i18n="logo">Loving Homes</h3>
+      <p data-i18n="footerDesc">فندق كلاب فاخر في هونغ كونغ يوفر بيئة آمنة ومريحة لرفيقك الوفي.</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="quickLinks">روابط سريعة</h4>
+      <ul class="footer-links">
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 data-i18n="contactInfo">اتصل بنا</h4>
+      <p data-i18n="location">هونغ كونغ</p>
+      <p>info@lovinghomes.hk</p>
+      <p>+852 0000 0000</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="copyright">© 2025 بيوت الحب. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+

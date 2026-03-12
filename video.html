@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Loving Homes | Video</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="header-flex">
+    <div class="header-left">
+      <a href="index.html" class="logo">Loving Homes</a>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+    </div>
+    <div class="header-controls">
+      <div class="font-controls">
+        <button onclick="decreaseFont()" class="font-btn">A-</button>
+        <button onclick="increaseFont()" class="font-btn">A+</button>
+        <button onclick="toggleLanguage()" id="langToggle" class="lang-btn">English</button>
+      </div>
+      <button onclick="toggleTextToSpeech()" id="ttsBtn" class="tts-btn">استمع</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html" data-i18n="home">الرئيسية</a></li>
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="gallery.html" data-i18n="gallery">معرض الصور</a></li>
+        <li><a href="video.html" class="active" data-i18n="video">الفيديو</a></li>
+        <li><a href="faq.html" data-i18n="faq">الأسئلة الشائعة</a></li>
+        <li><a href="booking.html" data-i18n="booking">الحجز</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero about-hero">
+    <div class="container hero-content">
+      <h1 data-i18n="videoTitle">مقاطعنا المرئية</h1>
+      <p data-i18n="videoDesc">
+        شاهد مقطعنا الترويجي لمرافقنا وخدماتنا المذهلة في بيوت الحب.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-box container">
+    <h2 data-i18n="videoHeading">اكتشف بيوت الحب</h2>
+    
+    <div class="video-container">
+      <video id="promoVideo" controlsList="nodownload">
+        <source src="../media/intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      
+      <div class="video-controls">
+        <button onclick="playVideo()" class="video-btn">▶ تشغيل</button>
+        <button onclick="pauseVideo()" class="video-btn">⏸ إيقاف</button>
+        <button onclick="restartVideo()" class="video-btn">⏮ إعادة</button>
+        
+        <div class="seek-container">
+          <label for="videoSeek">البحث:</label>
+          <input type="range" id="videoSeek" min="0" max="100" value="0" onchange="seekVideo()">
+          <span id="seekValue">0%</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-description">
+      <h3 data-i18n="videoAboutTitle">حول هذا الفيديو</h3>
+<p data-i18n="videoAboutDesc1">
+        A video about dogs and their care.
+      </p>
+      <p data-i18n="videoAboutDesc2">
+        يتميز فندقتنا بغرف ذات تحكم المناخ، وإشراف بيطرية على مدار الساعة، وأنشطة ترفيهية يومية، وتحديثات مباشرة لأصحاب الحيوانات الأليفة. كل كلب يُعامل كعائلة، مما يضمن حصوله على الحب والرعاية والاهتمام الذي يستحقه.
+      </p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2 data-i18n="videoCtaTitle">هل أنت مستعد لمنح كلبك تجربة فاخرة؟</h2>
+      <p data-i18n="videoCtaDesc">احجز الآن ودع صديقك الفروي يتمتع بعطلته الأحلام!</p>
+      <a href="booking.html" class="btn-gold" data-i18n="bookNowBtn">احجز الآن</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="main-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3 data-i18n="logo">Loving Homes</h3>
+      <p data-i18n="footerDesc">فندق كلاب فاخر في هونغ كونغ يوفر بيئة آمنة ومريحة لرفيقك الوفي.</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="quickLinks">روابط سريعة</h4>
+      <ul class="footer-links">
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 data-i18n="contactInfo">اتصل بنا</h4>
+      <p data-i18n="location">هونغ كونغ</p>
+      <p>info@lovinghomes.hk</p>
+      <p>+852 0000 0000</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="copyright">© 2025 بيوت الحب. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+

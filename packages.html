@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Loving Homes | Packages</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js" defer></script>
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="header-flex">
+    <div class="header-left">
+      <a href="index.html" class="logo">Loving Homes</a>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+    </div>
+    <div class="header-controls">
+      <div class="font-controls">
+        <button onclick="decreaseFont()" class="font-btn">A-</button>
+        <button onclick="increaseFont()" class="font-btn">A+</button>
+        <button onclick="toggleLanguage()" id="langToggle" class="lang-btn">English</button>
+      </div>
+      <button onclick="toggleTextToSpeech()" id="ttsBtn" class="tts-btn">استمع</button>
+    </div>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html" data-i18n="home">الرئيسية</a></li>
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" class="active" data-i18n="packages">الباقات</a></li>
+        <li><a href="gallery.html" data-i18n="gallery">معرض الصور</a></li>
+        <li><a href="video.html" data-i18n="video">الفيديو</a></li>
+        <li><a href="faq.html" data-i18n="faq">الأسئلة الشائعة</a></li>
+        <li><a href="booking.html" data-i18n="booking">الحجز</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero about-hero">
+    <div class="container hero-content">
+      <h1 data-i18n="packagesTitle">باقات الإقامة</h1>
+      <p data-i18n="packagesDesc">
+        اختر الباقة المناسبة لرفيقك الوفي واستمتع بالخدمات الفاخرة وتجربة إقامة لا تُنسى في بيوت الحب.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-box container">
+    <h2 data-i18n="availableOptions">خيارات الإقامة المتاحة</h2>
+
+    <div class="packages-grid">
+
+      <div class="package-card">
+        <h3 data-i18n="premiumPackage">الباقة الذهبية</h3>
+        <p data-i18n="premiumDesc">
+          أعلى مستوى من الفخامة، تشمل غرفة فندقية خاصة، أنشطة يومية، تحديثات مباشرة، ورعاية بيطرية مستمرة.
+        </p>
+        <ul class="list">
+          <li data-i18n="premium1">غرفة فاخرة مع تدفئة وتبريد</li>
+          <li data-i18n="premium2">6 أنشطة ترفيهية يومياً</li>
+          <li data-i18n="premium3">صور وتحديثات مباشرة لصاحب الكلب</li>
+          <li data-i18n="premium4">وجبات صحية مخصصة</li>
+          <li data-i18n="premium5">جلسات تمريض واستحمام</li>
+        </ul>
+        <a href="booking.html" class="btn-gold" data-i18n="bookPremium">احجز الذهبية</a>
+      </div>
+
+      <div class="package-card">
+        <h3 data-i18n="classicPackage">الباقة الكلاسيكية</h3>
+        <p data-i18n="classicDesc">
+          خيار مثالي للإقامة المتوسطة، توفر راحة ممتازة وأنشطة يومية مع مراقبة مستمرة.
+        </p>
+        <ul class="list">
+          <li data-i18n="classic1">غرفة مريحة ومجهزة بالكامل</li>
+          <li data-i18n="classic2">4 أنشطة يومياً</li>
+          <li data-i18n="classic3">تحديثات يومية</li>
+          <li data-i18n="classic4">وجبات صحية</li>
+        </ul>
+        <a href="booking.html" class="btn-gold" data-i18n="bookClassic">احجز الكلاسيكية</a>
+      </div>
+
+      <div class="package-card">
+        <h3 data-i18n="dayPassPackage">باقة اليوم الواحد</h3>
+        <p data-i18n="dayPassDesc">
+          مثالية للكلاب التي تحتاج رعاية خلال النهار فقط، تشمل اللعب والترفيه والمراقبة المستمرة.
+        </p>
+        <ul class="list">
+          <li data-i18n="dayPass1">3 أنشطة ترفيهية يومياً</li>
+          <li data-i18n="dayPass2">منطقة اللعب الخارجية</li>
+          <li data-i18n="dayPass3">مسار agility</li>
+          <li data-i18n="dayPass4">جلسات ترفيه قصيرة</li>
+        </ul>
+        <a href="booking.html" class="btn-gold" data-i18n="bookDayPass">احجز اليومية</a>
+      </div>
+
+      <div class="package-card">
+        <h3 data-i18n="customPackages">باقات مخصصة</h3>
+        <p data-i18n="customDesc">
+          إذا كان كلبك يحتاج رعاية خاصة أو إقامة طويلة المدى، يمكننا تصميم باقة مخصصة تلبي احتياجاته بالكامل.
+        </p>
+        <ul class="list">
+          <li data-i18n="custom1">خدمات إضافية عند الطلب</li>
+          <li data-i18n="custom2">مراقبة صحية خاصة</li>
+          <li data-i18n="custom3">أنشطة مخصصة</li>
+          <li data-i18n="custom4">خيارات الإقامة طويلة المدى</li>
+        </ul>
+        <a href="contact.html" class="btn-gold" data-i18n="contactForCustom">اتصل بنا للباقات المخصصة</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2 data-i18n="ctaTitle3">هل أنت مستعد لمنح كلبك إقامة فاخرة؟</h2>
+      <p data-i18n="ctaDesc3">اختر الباقة المناسبة وابدأ الحجز الآن.</p>
+      <a href="booking.html" class="btn-gold" data-i18n="startBooking">ابدأ الحجز</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="main-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3 data-i18n="logo">Loving Homes</h3>
+      <p data-i18n="footerDesc">فندق كلاب فاخر في هونغ كونغ يوفر بيئة آمنة ومريحة لرفيقك الوفي.</p>
+    </div>
+
+    <div>
+      <h4 data-i18n="quickLinks">روابط سريعة</h4>
+      <ul class="footer-links">
+        <li><a href="about.html" data-i18n="about">من نحن</a></li>
+        <li><a href="services.html" data-i18n="services">الخدمات</a></li>
+        <li><a href="packages.html" data-i18n="packages">الباقات</a></li>
+        <li><a href="contact.html" data-i18n="contact">اتصل بنا</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 data-i18n="contactInfo">اتصل بنا</h4>
+      <p data-i18n="location">هونغ كونغ</p>
+      <p>info@lovinghomes.hk</p>
+      <p>+852 0000 0000</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p data-i18n="copyright">© 2025 بيوت الحب. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+</body>
+</html>
+
+
